@@ -1,0 +1,7 @@
+docker images
+mkdir StudentProject
+cd StudentProject
+notepad student.txt
+notepad Dockerfile
+docker build -t studentimage .
+docker run studentimage
